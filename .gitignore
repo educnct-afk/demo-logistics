@@ -1,0 +1,7 @@
+dist/
+node_modules/
+.vercel/
+.claude/
+.DS_Store
+*.skill
+.env*

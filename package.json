@@ -1,0 +1,14 @@
+{
+  "name": "vertical-logistics-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vertical logistics suite, a front-end demo",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test tests/engine.test.js",
+    "dev": "node build.js && python3 -m http.server 4178 --bind 127.0.0.1 --directory dist"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
